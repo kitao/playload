@@ -232,12 +232,14 @@ export async function buildSite({ directory = join(root, 'dist') } = {}) {
       </li>`);
     }
     const pages = arcadePages(cards);
+    const total = `${cards.length} ${cards.length === 1 ? 'title' : 'titles'}`;
     for (const [index, current] of pages.entries()) {
       const navigation = arcadeNavigation(pages, index);
       await page('src/arcade/index.html', current.path + 'index.html', {
         PREVIEW_IMAGE: escapeHTML(new URL(appPreview, homepage).href),
         ARCADE_URL: escapeHTML(new URL(current.path, homepage).href),
         ARCADE_TITLE: index === 0 ? 'Playload Arcade' : `Playload Arcade — Page ${current.number}`,
+        ARCADE_COUNT: total,
         PAGE_NAVIGATION: navigation
           ? `<nav class="arcade-pagination" aria-label="Arcade pages">${navigation}</nav>`
           : '',

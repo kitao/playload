@@ -20,6 +20,7 @@ for (const [index, current] of pages.entries()) {
     await expect(page).toHaveTitle(
       index === 0 ? 'Playload Arcade' : `Playload Arcade — Page ${index + 1}`,
     );
+    await expect(page.locator('.arcade-count')).toHaveText(`${catalog.length} titles`);
     const game = page.locator('.game-link').first();
     const gameURL = new URL(await game.getAttribute('href'), page.url());
     const source = await decode(gameURL.hash);
@@ -90,6 +91,9 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
   browser,
 }) => {
   test.skip(pages.length < 2, 'The catalog fits on a single page.');
+  const secondEnd = Math.min(catalog.length, ARCADE_PAGE_SIZE * 2);
+  const secondRange =
+    secondEnd === ARCADE_PAGE_SIZE + 1 ? String(secondEnd) : `${ARCADE_PAGE_SIZE + 1}–${secondEnd}`;
   const context = await browser.newContext({
     javaScriptEnabled: false,
     viewport: { width: 375, height: 900 },
@@ -101,7 +105,9 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
     const firstTitles = await page.locator('.game-title').allTextContents();
     const navigation = page.getByRole('navigation', { name: 'Arcade pages' });
     await expect(navigation).toHaveCount(2);
-    await expect(navigation.first().locator('[aria-current="page"]')).toHaveText('1');
+    await expect(navigation.first().locator('[aria-current="page"]')).toHaveText(
+      `1–${ARCADE_PAGE_SIZE}`,
+    );
     await expect(navigation.first().getByRole('link', { name: 'Previous page' })).toHaveCount(0);
     const next = navigation.last().getByRole('link', { name: 'Next page' });
     await next.scrollIntoViewIfNeeded();
@@ -113,7 +119,7 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
     await next.click();
     await expect(page).toHaveURL(/\/playload\/arcade\/page\/2\/$/);
     await expect(page.locator('.games li')).toHaveCount(pages[1].cards.length);
-    await expect(page.locator('[aria-current="page"]')).toHaveText(['2', '2']);
+    await expect(page.locator('[aria-current="page"]')).toHaveText([secondRange, secondRange]);
     await expect(navigation.first().getByRole('link', { name: 'Next page' })).toHaveCount(
       pages.length > 2 ? 1 : 0,
     );
@@ -122,7 +128,7 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
       catalog.slice(0, ARCADE_PAGE_SIZE * 2).map((game) => game.title),
     );
     await page.reload();
-    await expect(page.locator('[aria-current="page"]')).toHaveText(['2', '2']);
+    await expect(page.locator('[aria-current="page"]')).toHaveText([secondRange, secondRange]);
     await page.goBack();
     await expect(page).toHaveURL(/\/playload\/arcade\/$/);
     await expect
@@ -131,7 +137,7 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
     await page
       .getByRole('navigation', { name: 'Arcade pages' })
       .first()
-      .getByRole('link', { name: 'Page 2', exact: true })
+      .getByRole('link', { name: `${secondRange}, page 2`, exact: true })
       .focus();
     await page.keyboard.press('Enter');
     await expect(page).toHaveURL(/\/playload\/arcade\/page\/2\/$/);

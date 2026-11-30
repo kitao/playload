@@ -350,16 +350,31 @@ test('an Arcade catalog crossing a page boundary builds linked static documents'
     ...game,
     title: `Game ${i + 1}`,
   }));
-  await writeFile(join(fixture, 'data/arcade.json'), JSON.stringify(games));
   const { buildSite: buildFixture } = await import(
     pathToFileURL(join(fixture, 'scripts/build.js'))
   );
   const directory = join(parent, 'dist');
-  await buildFixture({ directory });
+  for (const [count, label] of [
+    [0, '0 titles'],
+    [1, '1 title'],
+    [30, '30 titles'],
+    [31, '31 titles'],
+  ]) {
+    await writeFile(join(fixture, 'data/arcade.json'), JSON.stringify(games.slice(0, count)));
+    await buildFixture({ directory });
+    const html = await readFile(join(directory, 'playload/arcade/index.html'), 'utf8');
+    assert.equal((html.match(/class="game-link"/g) || []).length, Math.min(count, 30));
+    assert.equal((html.match(new RegExp(`class="arcade-count">${label}<`, 'g')) || []).length, 1);
+    assert.equal((html.match(/aria-label="Arcade pages"/g) || []).length, count > 30 ? 2 : 0);
+    assert.equal(existsSync(join(directory, 'playload/arcade/page/2/index.html')), count > 30);
+  }
   const first = await readFile(join(directory, 'playload/arcade/index.html'), 'utf8');
   const second = await readFile(join(directory, 'playload/arcade/page/2/index.html'), 'utf8');
   assert.equal((first.match(/class="game-link"/g) || []).length, ARCADE_PAGE_SIZE);
   assert.equal((second.match(/class="game-link"/g) || []).length, 1);
+  assert.match(first, /aria-current="page">1–30</);
+  assert.match(second, /aria-current="page">31</);
+  assert.match(second, /class="arcade-count">31 titles</);
   assert.match(first, /href="\/playload\/arcade\/page\/2\/" rel="next"/);
   assert.match(second, /href="\/playload\/arcade\/" rel="prev"/);
   assert.match(second, /<title>Playload Arcade — Page 2<\/title>/);

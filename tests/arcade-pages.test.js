@@ -8,6 +8,8 @@ test('one Arcade page keeps its existing URL and needs no navigation', () => {
     const pages = arcadePages(cards);
     assert.equal(pages.length, 1);
     assert.equal(pages[0].path, 'arcade/');
+    assert.equal(pages[0].start, count ? 1 : 0);
+    assert.equal(pages[0].end, count);
     assert.deepEqual(pages[0].cards, cards);
     assert.equal(arcadeNavigation(pages, 0), '');
   }
@@ -31,11 +33,52 @@ test('Arcade pagination keeps every game in order across page boundaries', () =>
   const first = arcadeNavigation(pages, 0),
     middle = arcadeNavigation(pages, 1),
     last = arcadeNavigation(pages, 2);
-  assert.match(first, /aria-disabled="true">Previous/);
+  assert.match(first, /aria-disabled="true" aria-hidden="true">‹/);
   assert.doesNotMatch(first, /rel="prev"/);
   assert.match(first, /href="\/playload\/arcade\/page\/2\/" rel="next"/);
   assert.match(middle, /href="\/playload\/arcade\/" rel="prev"/);
-  assert.match(middle, /aria-current="page" aria-label="Page 2">2/);
-  assert.match(last, /aria-disabled="true">Next/);
+  assert.match(middle, /aria-current="page">31–60</);
+  assert.match(last, /aria-disabled="true" aria-hidden="true">›/);
   assert.doesNotMatch(last, /rel="next"/);
+});
+
+test('Arcade counts describe the current listing without assigning game IDs', () => {
+  for (const [count, ranges] of [
+    [1, [[1, 1]]],
+    [30, [[1, 30]]],
+    [
+      31,
+      [
+        [1, 30],
+        [31, 31],
+      ],
+    ],
+    [
+      57,
+      [
+        [1, 30],
+        [31, 57],
+      ],
+    ],
+    [
+      61,
+      [
+        [1, 30],
+        [31, 60],
+        [61, 61],
+      ],
+    ],
+  ]) {
+    const cards = Array.from({ length: count }, (_, index) => ({ title: `Game ${index}` }));
+    const pages = arcadePages(cards);
+    assert.deepEqual(
+      pages.map(({ start, end }) => [start, end]),
+      ranges,
+    );
+    assert.deepEqual(
+      pages.flatMap((page) => page.cards),
+      cards,
+    );
+    assert(cards.every((card) => !Object.hasOwn(card, 'id')));
+  }
 });
