@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-03T09:54:06.725Z",
-  "scope": "Xのplayload通常検索（最新）を公開初日の2026-10-21まで遡り、リンク付き検索・提示された投稿・作者別確認と照合。X全投稿の網羅保証ではなく、実際に観測した投稿の監査。 2026-10-31はユーザー指定の5投稿を個別確認（X全件の再検索ではない）。 2026-11-01はユーザー指定の2投稿のみを個別確認。X全件・作者の全投稿の再探索ではない。 2026-11-01はさらにユーザー指定のMore Fish!・Crossy Chicken Ver.12の2投稿を確認して採用。X全件の再探索ではない。 2026-11-02はChromeでXの最新検索 playload since:2026-11-01 until:2026-11-03 を閲覧し、実際に観測した18投稿を照合。検索結果の網羅保証ではない。既存作品のゲーム該当性も見直した。 同じ最新検索を再読み込みしGBC Music playerの1投稿も追加確認（計19投稿）。 同日、ユーザー指定でゲームミュージックも収録対象に加え、GBC Music playerを採用。 GBC Music playerはユーザーの著作権に関する指摘を受け、原曲・許諾が未確認のため公開前に保留へ変更。現在の採用一覧は32作品。 2026-11-03はユーザー指定のhide3「SoukoBanChou」1投稿を個別確認して追加。X全件・作者の全投稿の再探索ではない。現在33作品。 同日、ユーザー指定のharuka_appsの2投稿を個別確認し、reveal.とPseudo 3D Racerの0.9.5対応版を採用。ユーザーの掲載判断によりhollow.・Brumaria・3D REVERSIを取り下げ。3D系は慎重に採用する方針を記録。最終掲載数は32作品。 同日の公開後、ユーザーの視覚的な品質判断によりPseudo 3D Racerも掲載を取り下げ。現在の掲載一覧は31作品。 同じ公開訂正で、ユーザー指定によりreveal.の画像を絵より陣取りが主役となる19%獲得の序盤へ差し替え。 同日、ユーザー指定でPseudo 3D Racerを再掲載し、様子を見る。reveal.の19%画像はユーザーに不採用とされ、撮り直し候補を確認中。 同日、ユーザー承認済みのreveal.画像（67%、顔から胴がつながり、段差のある陣地と階段状の線）へ差し替え。 同日、ユーザー指定のMicro Unicorn Attack投稿2117522578797740035を個別確認して採用。X全件の再探索ではない。 同日、指定された2DのREVERSI（2117561626719388123）とminesweeper ai.（2117548314698952871）を個別確認して取り込み。X全件の再探索ではない。 2026-11-04、ユーザー指定のPAC-MAN v0.6（2117884144399073486）を個別確認してローカル取り込み。 2026-11-05、ユーザー指定の美術館めぐり（2118169835700191383）を個別確認してローカル取り込み。 2026-11-06、登竜門（2118337460849848643）をユーザーの実機報告と既存の実画面確認に基づき取り込み。CPU参考値のみの保留提案を撤回。 2026-11-21、保留していたBrumariaの作者版v0.9.8について、11月10日UTCの更新告知と作品URLの返信を照合して採用。 2026-11-21、利用者が指定した「たまひろい」「きねんスタンプ」を追加し、「rubble.」「shatter.」「Rose in RGB light」を作品別に再採用。 同日、利用者指定のPLAYLOAD OSを追加。 2026-11-25は#Playloadの期間別X最新検索と公開投稿一覧を照合し、haruka_appsの11月1日以降の投稿、rukasufallの音楽投稿、TO THE MOONの投稿を個別確認。今回登録した新規15投稿はいずれも独立ブラウザで起動し、画面・基本操作・自動進行を確認。全作者・全投稿を網羅したとの主張ではない。 2026-11-25T12:14:01ZにYahooリアルタイム検索の#Playload結果113投稿（2026-10-20～11-24）を照合し、未記録32投稿を追加。検索サービスの取得範囲であり、Xの全件保証ではない。 2026-11-25、利用者が花摘み・noise run.を不採用、Athletic - SNES Music player・百合ヶ丘ソルシエール・おもちとコイン・CLOCK TOWERを採用と個別判断。 同日、利用者が9x9 go.を採用し、mahjong.を麻雀としての成立を条件に採用。CPU応答とコード上の局進行を確認して掲載用に追加。 同日、利用者がGBC Music playerを試聴し採用指定。既存ゲーム曲の再現も候補として評価。 同日、利用者が百合ヶ丘ソルシエールの採用を撤回し、言葉中心の画面表現を理由に不採用とした。 2026-11-25、公開Xの作者別投稿一覧を照合し、10SEC RACEとpayload.の原投稿、およびTewi Runnerの共有URLを新たに記録。AFTER LOAD HDへの言及・10SEC RACEへの感想・URLなしの先行投稿を作品投稿と誤分類していたため対象外に訂正。 2026-11-26、利用者判断によりpayload.はグリッチ表現、Tewi Runnerは内容の単純さを理由に不採用。 2026-11-26、利用者が10SEC RACEを実プレイし、実験的で分かりにくいグラフィックスとゲーム内容の単純さを理由に不採用。 2026-11-27は前回と重複する11月24日以降を対象に、公開Yahooリアルタイムの#Playload（先頭40件、総件数表示91）・playload通常検索（先頭40件、総件数表示113）、既知作者72アカウントの公開X投稿一覧先頭ページを照合。新作Brake & Go、花摘み更新版と作品以外の4投稿を記録。Brake & GoはYahoo検索の先頭結果に現れず、作者投稿一覧から発見した。検索の全件・全作者の網羅保証ではない。 同日、利用者指定で花摘み更新版を不採用、Brake & Goを採用。操作説明4文字列だけを正規シンボルへ変更した掲載版と通常走行の橋の画像をローカル一覧へ追加。外部公開は行っていない。 2026-11-28、利用者指定のIdentifier Jump（11月27日公開）を個別に採用。操作表示7箇所だけを調整した掲載版と、通常プレイで主人公・敵・足場が見える画像をローカル一覧へ追加。今回の取り込みで外部公開は行っていない。 2026-12-01、利用者指定のultimate tic-tac-toe.を個別に採用。CPU応手と2人対戦の完局・再戦を確認し、作者版のままローカル一覧へ追加。 2026-12-02、公開リアルタイム検索と既存作者の公開投稿からSwayriseの元投稿と共有URLを特定し、個別に確認。操作表記2箇所を調整してローカル一覧へ追加。 2026-12-03、Yahooリアルタイムのplayload検索からMini Pinballを見つけ、元投稿の作品URLと作者の公開投稿一覧の先頭ページを照合して個別確認。作者の共有URLをローカル一覧へ追加。",
+  "checkedAt": "2026-12-12T17:47:06.396Z",
+  "scope": "Xのplayload通常検索（最新）を公開初日の2026-10-21まで遡り、リンク付き検索・提示された投稿・作者別確認と照合。X全投稿の網羅保証ではなく、実際に観測した投稿の監査。 2026-10-31はユーザー指定の5投稿を個別確認（X全件の再検索ではない）。 2026-11-01はユーザー指定の2投稿のみを個別確認。X全件・作者の全投稿の再探索ではない。 2026-11-01はさらにユーザー指定のMore Fish!・Crossy Chicken Ver.12の2投稿を確認して採用。X全件の再探索ではない。 2026-11-02はChromeでXの最新検索 playload since:2026-11-01 until:2026-11-03 を閲覧し、実際に観測した18投稿を照合。検索結果の網羅保証ではない。既存作品のゲーム該当性も見直した。 同じ最新検索を再読み込みしGBC Music playerの1投稿も追加確認（計19投稿）。 同日、ユーザー指定でゲームミュージックも収録対象に加え、GBC Music playerを採用。 GBC Music playerはユーザーの著作権に関する指摘を受け、原曲・許諾が未確認のため公開前に保留へ変更。現在の採用一覧は32作品。 2026-11-03はユーザー指定のhide3「SoukoBanChou」1投稿を個別確認して追加。X全件・作者の全投稿の再探索ではない。現在33作品。 同日、ユーザー指定のharuka_appsの2投稿を個別確認し、reveal.とPseudo 3D Racerの0.9.5対応版を採用。ユーザーの掲載判断によりhollow.・Brumaria・3D REVERSIを取り下げ。3D系は慎重に採用する方針を記録。最終掲載数は32作品。 同日の公開後、ユーザーの視覚的な品質判断によりPseudo 3D Racerも掲載を取り下げ。現在の掲載一覧は31作品。 同じ公開訂正で、ユーザー指定によりreveal.の画像を絵より陣取りが主役となる19%獲得の序盤へ差し替え。 同日、ユーザー指定でPseudo 3D Racerを再掲載し、様子を見る。reveal.の19%画像はユーザーに不採用とされ、撮り直し候補を確認中。 同日、ユーザー承認済みのreveal.画像（67%、顔から胴がつながり、段差のある陣地と階段状の線）へ差し替え。 同日、ユーザー指定のMicro Unicorn Attack投稿2117522578797740035を個別確認して採用。X全件の再探索ではない。 同日、指定された2DのREVERSI（2117561626719388123）とminesweeper ai.（2117548314698952871）を個別確認して取り込み。X全件の再探索ではない。 2026-11-04、ユーザー指定のPAC-MAN v0.6（2117884144399073486）を個別確認してローカル取り込み。 2026-11-05、ユーザー指定の美術館めぐり（2118169835700191383）を個別確認してローカル取り込み。 2026-11-06、登竜門（2118337460849848643）をユーザーの実機報告と既存の実画面確認に基づき取り込み。CPU参考値のみの保留提案を撤回。 2026-11-21、保留していたBrumariaの作者版v0.9.8について、11月10日UTCの更新告知と作品URLの返信を照合して採用。 2026-11-21、利用者が指定した「たまひろい」「きねんスタンプ」を追加し、「rubble.」「shatter.」「Rose in RGB light」を作品別に再採用。 同日、利用者指定のPLAYLOAD OSを追加。 2026-11-25は#Playloadの期間別X最新検索と公開投稿一覧を照合し、haruka_appsの11月1日以降の投稿、rukasufallの音楽投稿、TO THE MOONの投稿を個別確認。今回登録した新規15投稿はいずれも独立ブラウザで起動し、画面・基本操作・自動進行を確認。全作者・全投稿を網羅したとの主張ではない。 2026-11-25T12:14:01ZにYahooリアルタイム検索の#Playload結果113投稿（2026-10-20～11-24）を照合し、未記録32投稿を追加。検索サービスの取得範囲であり、Xの全件保証ではない。 2026-11-25、利用者が花摘み・noise run.を不採用、Athletic - SNES Music player・百合ヶ丘ソルシエール・おもちとコイン・CLOCK TOWERを採用と個別判断。 同日、利用者が9x9 go.を採用し、mahjong.を麻雀としての成立を条件に採用。CPU応答とコード上の局進行を確認して掲載用に追加。 同日、利用者がGBC Music playerを試聴し採用指定。既存ゲーム曲の再現も候補として評価。 同日、利用者が百合ヶ丘ソルシエールの採用を撤回し、言葉中心の画面表現を理由に不採用とした。 2026-11-25、公開Xの作者別投稿一覧を照合し、10SEC RACEとpayload.の原投稿、およびTewi Runnerの共有URLを新たに記録。AFTER LOAD HDへの言及・10SEC RACEへの感想・URLなしの先行投稿を作品投稿と誤分類していたため対象外に訂正。 2026-11-26、利用者判断によりpayload.はグリッチ表現、Tewi Runnerは内容の単純さを理由に不採用。 2026-11-26、利用者が10SEC RACEを実プレイし、実験的で分かりにくいグラフィックスとゲーム内容の単純さを理由に不採用。 2026-11-27は前回と重複する11月24日以降を対象に、公開Yahooリアルタイムの#Playload（先頭40件、総件数表示91）・playload通常検索（先頭40件、総件数表示113）、既知作者72アカウントの公開X投稿一覧先頭ページを照合。新作Brake & Go、花摘み更新版と作品以外の4投稿を記録。Brake & GoはYahoo検索の先頭結果に現れず、作者投稿一覧から発見した。検索の全件・全作者の網羅保証ではない。 同日、利用者指定で花摘み更新版を不採用、Brake & Goを採用。操作説明4文字列だけを正規シンボルへ変更した掲載版と通常走行の橋の画像をローカル一覧へ追加。外部公開は行っていない。 2026-11-28、利用者指定のIdentifier Jump（11月27日公開）を個別に採用。操作表示7箇所だけを調整した掲載版と、通常プレイで主人公・敵・足場が見える画像をローカル一覧へ追加。今回の取り込みで外部公開は行っていない。 2026-12-01、利用者指定のultimate tic-tac-toe.を個別に採用。CPU応手と2人対戦の完局・再戦を確認し、作者版のままローカル一覧へ追加。 2026-12-02、公開リアルタイム検索と既存作者の公開投稿からSwayriseの元投稿と共有URLを特定し、個別に確認。操作表記2箇所を調整してローカル一覧へ追加。 2026-12-03、Yahooリアルタイムのplayload検索からMini Pinballを見つけ、元投稿の作品URLと作者の公開投稿一覧の先頭ページを照合して個別確認。作者の共有URLをローカル一覧へ追加。 2026-12-13、前回と重なる12月2日以降の公開Yahooリアルタイム検索の#Playload新着表示を確認。Fast-RのX元投稿と作者の公開プロフィール先頭を照合し、KUNOICHI ANA RUNを作者版のまま個別にローカル採用。ログインが必要なXの最新検索は確認範囲外。",
   "counts": {
-    "catalog": 60,
+    "catalog": 61,
     "adapted": 33,
     "normalSearchObserved": 140,
-    "uniqueAuditedPosts": 249,
+    "uniqueAuditedPosts": 250,
     "byStatus": {
       "重複／旧版": 38,
       "不採用": 23,
-      "採用": 60,
+      "採用": 61,
       "対象外": 96,
       "保留": 20,
       "差し替え": 1,
@@ -2070,6 +2070,37 @@
     "GBC Music playerは原曲・権利者・利用許諾を特定できていないため掲載保留。違法性を断定したものではない。"
   ],
   "games": [
+    {
+      "title": "KUNOICHI ANA RUN",
+      "author": "Fast-R",
+      "authorUrl": "https://x.com/hoteri_lowp",
+      "sourceUrl": "https://x.com/hoteri_lowp/status/2131715596534559111",
+      "publishedAt": "2026-12-12T11:39:38.000Z",
+      "url": "/playload/app/#v1.rVfrctu4Ff6fp1C2DUGYEI0LbyZNq4mTOtkklnedpE09ngwFghJjieKItCONRi-xD9MH6pN0AFAipSTddCairSEOgA_nHHznouPj3t_qvJ6K3uv3l8NX5y9f9Z5ePu39_v7y0VTUvXIZU4xW8YmHHlYxRhWXX2UaU_R5VsYYzUdVXIgvvaeLRbIyIZo-xBhNk6omGMcYjYoqxojfL67mlYj7BI3Gs3c5v5ModVILuWSaF3eNbJJf8xhHj_i8qOre1ZtPV0_fXXfw2zeACaa48wEI6BdKKcWBfKSIYB8zKeaY80CvCuSgu5EIP-UMM8LICDNMAAIZz0SWpSlPBZbPFp6TDHu7jQJ7e1rslMCYygmOvY6IYOLJpys6YSeMNUoQpZRSXWJB1DE3EH5KMswwY4z-bxUdLLCPyYGKQUfFH3Udk87QkP53XNeiONgNsPiOuY3LcEAEE3vm7rD2zD0RvsCpUoBRxoiC3RqcjLbmEswJJ8HWOIAAVwoGLazSZ8_g7iVRx9mai1tzg4Ypgbbrm-ZiTAJH7Im0wQABT5vrMd9nnr5d5jHBdvd7aO7PVPEnu-5nmQvR1ZtP58M33w5nBzHkdV3CkPMnAge5-wKKGPL1Oa9ffLyOwdNn589f_P3i5atfX78B0aPsvuB1Pi966SL5cjVNVmJhLtEKlXCdZ2aTox7HcQnX24RVRjIJpnGTiW7KOI6dAQ3L2yibL0w5mcc4yk8JjXLLgiUf3zTH3-S3t3aZ1HF6k99u5EoeNx64-Wo7U7urckE8pdIO48i57Q4ssj-k-0N2i_hNfgs3TQK9iNfgLQhBe2GKFj5A4HInDpqgVrQYSrGPM5yRjGUs87MsAwhcgRAIKcVZkHFNJoDAbyAEWRbgUSZB9DdA4HclxiRL5ZH6GyBwDULQrpPfCuSdPJJ0Vyvx-0ZBmb989TCJ_aERk4wIljEhaQYQ-AcIAUuIIFLHNvn9U4oDP8iwUHY6Wvy49Yn-JCpxfZSrMz8TfhsYAIF_SXNwxgMRMIfssH9pQXzSuuovOzHfukti_1X5ZP8DEHiixEniulnWiTtDgVCKcRBgTAjGjgM20aMta-56edG7UHS70yy7uLm77VC8pVKCRoijFAnF8kSSrJELGOWZOdISK0ArNGpkfLvKChBvZGm7zgoU3pZlzy7efjp_SWLwjrj4rf_hZOheUmABYYyFkXIjNdTb2Eg6gpQbydAZG0OXG8BeiFIktRlApMHoDswfMgXGx_rJzvWzHY-fj59zY9zFiFTnwqfz-7Tbm6yXoWxlQhKgKrSpu0HrZXjiolXIsJSQQEmII0XEkSK2gWiST6cHMETCnHhqedB5J24zgAfJ5tmFCdfbu5v05llPocL1xF7246pMj2zqSidP7OVpn1E4sZcx8XCkr3FiS7dP7JWMTxmMkk7qn0C5RC6Q01agFrRCizpb-ZWUb7Y6cKmD9hBc860S3K7U7UsliAf5nhLcXiIuVfhFkRwB9ee3mDqTUaxS2bq8r80cEUdSHLkwasau5DZicLPpcjX5UphLuJYoi_htUk_sRVKk85kJUR1PH85iYhiLU5u5AxLKIVVDzx1QNWRqGLgDFuJoPqrs8r6ayItaolVYx3FMB4GjXtjAo-GJh-qw3sCuCnWyqC-SmTDhWrW8kWx5I9nyRrLljVTLG6mWN5ItbrRrcSPV4kZtixvtWtzooDmOtKXEx9tXGshX1QiTqJwmKxMj8I46kvnEGbqXhI_F0OOgq-wsryoTrvU2KpXsMzvQ2wkCH_Al4QDqMT0Yd-DdoXNJxkYmg9HgxpCNjESew6eVibsMrnN-Z8J1I9-165YVbbktWaPViWOs755gRBCY5D1gXdeLvBibsreHdpmk19LZpoeAbIJ8TQ2KPATu7ot5zid5LymS3uK-AMhT0IoR2XQ-X5i7048phk-oOk_u99AJAv_549_6JiUvo06VpxideOibMC58QnUerIvSdCDsUCFaiPp-UWw61tHGOkRQY1YHteLHBMPv2vijLvlho10UaKMXojU7z8xyedYngWSyjmtik2hlxQ-r6GFlxTZz5KLVWXziwfWO55vvncm2R3YcWsoK4sBNx29rHSI6eprfdpvWgU1QPGHYww1LNF-b6rHja1MA4KbZYVlRxS2racS-8jYqJnF6Jh0pjSomUP2ETCPdcHWWp8cEY13dzprghettFHMZxZbVxoguPjoExfj8xcU5gJvpgwac5YXpdumkpcnSxCjtj4rqyMXw2MMQqryx2-PYHqLW9OHIdmhDiZZH6ddESM-wYaRPCManwcAL_08aFRPDSM-w3thelGF8npWnFK4fVrHMZ3GMB33XdsK-K_Nb6wQ9SQY7ZzCVj8T4HIT7Dho_e_7iAig2PB7VhTrkYXXaJ7YHH1ZHse26f84_nVwPqolM5lNRjOuJripyZh7PR9VNfhvNm7ol0eaqZgV6xUyVrS3SZ1nr5qMK5pn52V6ezeAs_mwvVaGoymnOhSxMMMr7_SYrzywfWypwiLVXjY48DCM-L-q8uBcbdWytyaxr5NxeykQD3qoGe1etWRvQyagyy2V_bi_hKSGGsToLXKgT-kZMK9HbgZJD0N9UZy3baNkzIwqjdj7A35r_5qFUHuoF3UOV0wSP9cF04ITeQQaq-HEgE2V74ly2Au9VQy67b9lqI8FhpIw4WPZYdwsfVS-tVn3PHTvhqj-3V1K21XMvB48WIrnbHOaj3fzACTV56YCFWxrTcN8elfg3j_4L",
+      "image": "assets/images/arcade/kunoichi-ana-run.png",
+      "adapted": false,
+      "compressedBytes": 2064,
+      "selectionReason": "Ⓐの押し方で跳ぶ高さが変わり、二段ジャンプで地上の障害物や鳥をかわす。走る忍者の姿勢がジャンプごとに変わり、障害物の高さに合わせて踏み切る位置を選ぶ楽しさがある。",
+      "validation": {
+        "checkedAt": "2026-12-12T17:39:51.357Z",
+        "sourceSha256": "466386a19d9dd2f06ec6079a74c93a79efd4c23522742dd86f8fcfb5cb4a5cca",
+        "compressedBytes": 2064,
+        "urlLength": 2787,
+        "browser": "Headless Chromium / Playload 0.9.7",
+        "scope": "Chromiumの通常プレイでキーボードのⒶ（Z）による開始、押下時間によるジャンプの高さの変化、二段ジャンプ、得点、衝突、タイトルを経由する再挑戦を確認。390×844のタッチエミュレーションで画面のⒶによる開始、長押し、二段ジャンプ、再挑戦を確認。方向とⒷは使用しない。高さの異なる地上障害物と低空の鳥が実画面に出現。効果音とBGMの発音を波形で確認した。追加の通常走行では3,650フレーム継続し、衝突前に走行確認を終了した。",
+        "engineScope": "乱数シード5通りで実エンジンに通常のⒶ入力を与えた。合計10,843フレームで描画・PCG上限超過なし。最高287点までの加速・障害物の変化、衝突後の再挑戦と最高点保持を確認。",
+        "limitations": "実機スマートフォンでの動作と音の聴感は未確認。高空の鳥と加速の上限は確認できた範囲を超える。",
+        "screenshot": {
+          "scene": "得点185。二段ジャンプ中の忍者が左上に、羽を広げた青い鳥が進行方向の斜め下に見える。",
+          "method": "作者版をローカルのPlayload 0.9.7で起動し、Zキーで通常プレイ。低空の鳥が出るまで進み、CRTを有効にしたままアプリのScreenshotで保存。縮小した一覧サイズで複数候補を比較した。",
+          "selectionReason": "明るい青の鳥と緑の忍者が黒い背景の別々の位置に見える。地形に紛れず、障害物と自機の進行方向を縮小表示でも追える。",
+          "capturedAt": "2026-12-12T17:37:39.704Z",
+          "width": 640,
+          "height": 576,
+          "sha256": "404f58cf1e0653dc184f1bbcfaeca2afaba4e98df466b08c0d44dd36ad62e573"
+        }
+      }
+    },
     {
       "title": "Mini Pinball",
       "author": "たまちゃん",
@@ -8347,6 +8378,28 @@
         "実エンジンで打ち出し時間とフリッパー操作を変えて検査。3球消費、GAME OVER、最高得点表示用の値、Ⓐでの再挑戦を確認。描画・PCG上限超過なし。",
         "GAME OVERと再挑戦は実エンジンによる確認。実機スマホの動作と音の聴感は未確認。打ち出し直後の救済があるため、繰り返しの打ち出しでも得点できる。"
       ]
+    },
+    {
+      "title": "KUNOICHI ANA RUN",
+      "author": "Fast-R",
+      "authorUrl": "https://x.com/hoteri_lowp",
+      "sourceUrl": "https://x.com/hoteri_lowp/status/2131715596534559111",
+      "publishedAt": "2026-12-12T11:39:38.000Z",
+      "shortUrl": "https://t.co/1ncef8jVP2",
+      "workUrl": "https://kitao.dev/playload/app/#v1.rVfrctu4Ff6fp1C2DUGYEI0LbyZNq4mTOtkklnedpE09ngwFghJjieKItCONRi-xD9MH6pN0AFAipSTddCairSEOgA_nHHznouPj3t_qvJ6K3uv3l8NX5y9f9Z5ePu39_v7y0VTUvXIZU4xW8YmHHlYxRhWXX2UaU_R5VsYYzUdVXIgvvaeLRbIyIZo-xBhNk6omGMcYjYoqxojfL67mlYj7BI3Gs3c5v5ModVILuWSaF3eNbJJf8xhHj_i8qOre1ZtPV0_fXXfw2zeACaa48wEI6BdKKcWBfKSIYB8zKeaY80CvCuSgu5EIP-UMM8LICDNMAAIZz0SWpSlPBZbPFp6TDHu7jQJ7e1rslMCYygmOvY6IYOLJpys6YSeMNUoQpZRSXWJB1DE3EH5KMswwY4z-bxUdLLCPyYGKQUfFH3Udk87QkP53XNeiONgNsPiOuY3LcEAEE3vm7rD2zD0RvsCpUoBRxoiC3RqcjLbmEswJJ8HWOIAAVwoGLazSZ8_g7iVRx9mai1tzg4Ypgbbrm-ZiTAJH7Im0wQABT5vrMd9nnr5d5jHBdvd7aO7PVPEnu-5nmQvR1ZtP58M33w5nBzHkdV3CkPMnAge5-wKKGPL1Oa9ffLyOwdNn589f_P3i5atfX78B0aPsvuB1Pi966SL5cjVNVmJhLtEKlXCdZ2aTox7HcQnX24RVRjIJpnGTiW7KOI6dAQ3L2yibL0w5mcc4yk8JjXLLgiUf3zTH3-S3t3aZ1HF6k99u5EoeNx64-Wo7U7urckE8pdIO48i57Q4ssj-k-0N2i_hNfgs3TQK9iNfgLQhBe2GKFj5A4HInDpqgVrQYSrGPM5yRjGUs87MsAwhcgRAIKcVZkHFNJoDAbyAEWRbgUSZB9DdA4HclxiRL5ZH6GyBwDULQrpPfCuSdPJJ0Vyvx-0ZBmb989TCJ_aERk4wIljEhaQYQ-AcIAUuIIFLHNvn9U4oDP8iwUHY6Wvy49Yn-JCpxfZSrMz8TfhsYAIF_SXNwxgMRMIfssH9pQXzSuuovOzHfukti_1X5ZP8DEHiixEniulnWiTtDgVCKcRBgTAjGjgM20aMta-56edG7UHS70yy7uLm77VC8pVKCRoijFAnF8kSSrJELGOWZOdISK0ArNGpkfLvKChBvZGm7zgoU3pZlzy7efjp_SWLwjrj4rf_hZOheUmABYYyFkXIjNdTb2Eg6gpQbydAZG0OXG8BeiFIktRlApMHoDswfMgXGx_rJzvWzHY-fj59zY9zFiFTnwqfz-7Tbm6yXoWxlQhKgKrSpu0HrZXjiolXIsJSQQEmII0XEkSK2gWiST6cHMETCnHhqedB5J24zgAfJ5tmFCdfbu5v05llPocL1xF7246pMj2zqSidP7OVpn1E4sZcx8XCkr3FiS7dP7JWMTxmMkk7qn0C5RC6Q01agFrRCizpb-ZWUb7Y6cKmD9hBc860S3K7U7UsliAf5nhLcXiIuVfhFkRwB9ee3mDqTUaxS2bq8r80cEUdSHLkwasau5DZicLPpcjX5UphLuJYoi_htUk_sRVKk85kJUR1PH85iYhiLU5u5AxLKIVVDzx1QNWRqGLgDFuJoPqrs8r6ayItaolVYx3FMB4GjXtjAo-GJh-qw3sCuCnWyqC-SmTDhWrW8kWx5I9nyRrLljVTLG6mWN5ItbrRrcSPV4kZtixvtWtzooDmOtKXEx9tXGshX1QiTqJwmKxMj8I46kvnEGbqXhI_F0OOgq-wsryoTrvU2KpXsMzvQ2wkCH_Al4QDqMT0Yd-DdoXNJxkYmg9HgxpCNjESew6eVibsMrnN-Z8J1I9-165YVbbktWaPViWOs755gRBCY5D1gXdeLvBibsreHdpmk19LZpoeAbIJ8TQ2KPATu7ot5zid5LymS3uK-AMhT0IoR2XQ-X5i7048phk-oOk_u99AJAv_549_6JiUvo06VpxideOibMC58QnUerIvSdCDsUCFaiPp-UWw61tHGOkRQY1YHteLHBMPv2vijLvlho10UaKMXojU7z8xyedYngWSyjmtik2hlxQ-r6GFlxTZz5KLVWXziwfWO55vvncm2R3YcWsoK4sBNx29rHSI6eprfdpvWgU1QPGHYww1LNF-b6rHja1MA4KbZYVlRxS2racS-8jYqJnF6Jh0pjSomUP2ETCPdcHWWp8cEY13dzprghettFHMZxZbVxoguPjoExfj8xcU5gJvpgwac5YXpdumkpcnSxCjtj4rqyMXw2MMQqryx2-PYHqLW9OHIdmhDiZZH6ddESM-wYaRPCManwcAL_08aFRPDSM-w3thelGF8npWnFK4fVrHMZ3GMB33XdsK-K_Nb6wQ9SQY7ZzCVj8T4HIT7Dho_e_7iAig2PB7VhTrkYXXaJ7YHH1ZHse26f84_nVwPqolM5lNRjOuJripyZh7PR9VNfhvNm7ol0eaqZgV6xUyVrS3SZ1nr5qMK5pn52V6ezeAs_mwvVaGoymnOhSxMMMr7_SYrzywfWypwiLVXjY48DCM-L-q8uBcbdWytyaxr5NxeykQD3qoGe1etWRvQyagyy2V_bi_hKSGGsToLXKgT-kZMK9HbgZJD0N9UZy3baNkzIwqjdj7A35r_5qFUHuoF3UOV0wSP9cF04ITeQQaq-HEgE2V74ly2Au9VQy67b9lqI8FhpIw4WPZYdwsfVS-tVn3PHTvhqj-3V1K21XMvB48WIrnbHOaj3fzACTV56YCFWxrTcN8elfg3j_4L",
+      "compressedBytes": 2064,
+      "sourceSha256": "466386a19d9dd2f06ec6079a74c93a79efd4c23522742dd86f8fcfb5cb4a5cca",
+      "status": "採用",
+      "reason": "Ⓐの押し方で跳ぶ高さが変わり、二段ジャンプで地上の障害物や鳥をかわす。走る忍者の姿勢がジャンプごとに変わり、障害物の高さに合わせて踏み切る位置を選ぶ楽しさがある。",
+      "checkedAt": "2026-12-12T17:39:51.357Z",
+      "observations": [
+        "12月12日20:39（JST）の元投稿と作者プロフィールの先頭を照合。確認した範囲では別版・関連する返信なし。投稿IDの時刻と表示分が一致。",
+        "短縮URLを解決し、作者の共有フラグメントを掲載URLへそのまま使用。作品内の操作表記はすでにⒶ。",
+        "Chromiumの通常プレイでキーボードのⒶ（Z）による開始、押下時間によるジャンプの高さの変化、二段ジャンプ、得点、衝突、タイトルを経由する再挑戦を確認。390×844のタッチエミュレーションで画面のⒶによる開始、長押し、二段ジャンプ、再挑戦を確認。方向とⒷは使用しない。高さの異なる地上障害物と低空の鳥が実画面に出現。効果音とBGMの発音を波形で確認した。追加の通常走行では3,650フレーム継続し、衝突前に走行確認を終了した。",
+        "乱数シード5通りで実エンジンに通常のⒶ入力を与えた。合計10,843フレームで描画・PCG上限超過なし。最高287点までの加速・障害物の変化、衝突後の再挑戦と最高点保持を確認。",
+        "実機スマートフォンでの動作と音の聴感は未確認。高空の鳥と加速の上限は確認できた範囲を超える。"
+      ],
+      "catalogUrl": "/playload/app/#v1.rVfrctu4Ff6fp1C2DUGYEI0LbyZNq4mTOtkklnedpE09ngwFghJjieKItCONRi-xD9MH6pN0AFAipSTddCairSEOgA_nHHznouPj3t_qvJ6K3uv3l8NX5y9f9Z5ePu39_v7y0VTUvXIZU4xW8YmHHlYxRhWXX2UaU_R5VsYYzUdVXIgvvaeLRbIyIZo-xBhNk6omGMcYjYoqxojfL67mlYj7BI3Gs3c5v5ModVILuWSaF3eNbJJf8xhHj_i8qOre1ZtPV0_fXXfw2zeACaa48wEI6BdKKcWBfKSIYB8zKeaY80CvCuSgu5EIP-UMM8LICDNMAAIZz0SWpSlPBZbPFp6TDHu7jQJ7e1rslMCYygmOvY6IYOLJpys6YSeMNUoQpZRSXWJB1DE3EH5KMswwY4z-bxUdLLCPyYGKQUfFH3Udk87QkP53XNeiONgNsPiOuY3LcEAEE3vm7rD2zD0RvsCpUoBRxoiC3RqcjLbmEswJJ8HWOIAAVwoGLazSZ8_g7iVRx9mai1tzg4Ypgbbrm-ZiTAJH7Im0wQABT5vrMd9nnr5d5jHBdvd7aO7PVPEnu-5nmQvR1ZtP58M33w5nBzHkdV3CkPMnAge5-wKKGPL1Oa9ffLyOwdNn589f_P3i5atfX78B0aPsvuB1Pi966SL5cjVNVmJhLtEKlXCdZ2aTox7HcQnX24RVRjIJpnGTiW7KOI6dAQ3L2yibL0w5mcc4yk8JjXLLgiUf3zTH3-S3t3aZ1HF6k99u5EoeNx64-Wo7U7urckE8pdIO48i57Q4ssj-k-0N2i_hNfgs3TQK9iNfgLQhBe2GKFj5A4HInDpqgVrQYSrGPM5yRjGUs87MsAwhcgRAIKcVZkHFNJoDAbyAEWRbgUSZB9DdA4HclxiRL5ZH6GyBwDULQrpPfCuSdPJJ0Vyvx-0ZBmb989TCJ_aERk4wIljEhaQYQ-AcIAUuIIFLHNvn9U4oDP8iwUHY6Wvy49Yn-JCpxfZSrMz8TfhsYAIF_SXNwxgMRMIfssH9pQXzSuuovOzHfukti_1X5ZP8DEHiixEniulnWiTtDgVCKcRBgTAjGjgM20aMta-56edG7UHS70yy7uLm77VC8pVKCRoijFAnF8kSSrJELGOWZOdISK0ArNGpkfLvKChBvZGm7zgoU3pZlzy7efjp_SWLwjrj4rf_hZOheUmABYYyFkXIjNdTb2Eg6gpQbydAZG0OXG8BeiFIktRlApMHoDswfMgXGx_rJzvWzHY-fj59zY9zFiFTnwqfz-7Tbm6yXoWxlQhKgKrSpu0HrZXjiolXIsJSQQEmII0XEkSK2gWiST6cHMETCnHhqedB5J24zgAfJ5tmFCdfbu5v05llPocL1xF7246pMj2zqSidP7OVpn1E4sZcx8XCkr3FiS7dP7JWMTxmMkk7qn0C5RC6Q01agFrRCizpb-ZWUb7Y6cKmD9hBc860S3K7U7UsliAf5nhLcXiIuVfhFkRwB9ee3mDqTUaxS2bq8r80cEUdSHLkwasau5DZicLPpcjX5UphLuJYoi_htUk_sRVKk85kJUR1PH85iYhiLU5u5AxLKIVVDzx1QNWRqGLgDFuJoPqrs8r6ayItaolVYx3FMB4GjXtjAo-GJh-qw3sCuCnWyqC-SmTDhWrW8kWx5I9nyRrLljVTLG6mWN5ItbrRrcSPV4kZtixvtWtzooDmOtKXEx9tXGshX1QiTqJwmKxMj8I46kvnEGbqXhI_F0OOgq-wsryoTrvU2KpXsMzvQ2wkCH_Al4QDqMT0Yd-DdoXNJxkYmg9HgxpCNjESew6eVibsMrnN-Z8J1I9-165YVbbktWaPViWOs755gRBCY5D1gXdeLvBibsreHdpmk19LZpoeAbIJ8TQ2KPATu7ot5zid5LymS3uK-AMhT0IoR2XQ-X5i7048phk-oOk_u99AJAv_549_6JiUvo06VpxideOibMC58QnUerIvSdCDsUCFaiPp-UWw61tHGOkRQY1YHteLHBMPv2vijLvlho10UaKMXojU7z8xyedYngWSyjmtik2hlxQ-r6GFlxTZz5KLVWXziwfWO55vvncm2R3YcWsoK4sBNx29rHSI6eprfdpvWgU1QPGHYww1LNF-b6rHja1MA4KbZYVlRxS2racS-8jYqJnF6Jh0pjSomUP2ETCPdcHWWp8cEY13dzprghettFHMZxZbVxoguPjoExfj8xcU5gJvpgwac5YXpdumkpcnSxCjtj4rqyMXw2MMQqryx2-PYHqLW9OHIdmhDiZZH6ddESM-wYaRPCManwcAL_08aFRPDSM-w3thelGF8npWnFK4fVrHMZ3GMB33XdsK-K_Nb6wQ9SQY7ZzCVj8T4HIT7Dho_e_7iAig2PB7VhTrkYXXaJ7YHH1ZHse26f84_nVwPqolM5lNRjOuJripyZh7PR9VNfhvNm7ol0eaqZgV6xUyVrS3SZ1nr5qMK5pn52V6ezeAs_mwvVaGoymnOhSxMMMr7_SYrzywfWypwiLVXjY48DCM-L-q8uBcbdWytyaxr5NxeykQD3qoGe1etWRvQyagyy2V_bi_hKSGGsToLXKgT-kZMK9HbgZJD0N9UZy3baNkzIwqjdj7A35r_5qFUHuoF3UOV0wSP9cF04ITeQQaq-HEgE2V74ly2Au9VQy67b9lqI8FhpIw4WPZYdwsfVS-tVn3PHTvhqj-3V1K21XMvB48WIrnbHOaj3fzACTV56YCFWxrTcN8elfg3j_4L"
     }
   ],
   "criteria": "docs/design.mdに従う。操作して遊べるゲームとゲームミュージック作品を収録する。自由移動・探索・地形への干渉もゲームとして含む。一般の映像・音楽鑑賞デモは対象外。学習等の題材名で判断しない。既存掲載ゲームは品質通過済み、新規候補は明らかに品質が低ければ採用しない。ノイズは文脈、制御、正常復帰、操作への影響で判断する。 既存のゲームミュージックを使っていることだけを理由に候補から外さず、掲載時の利用条件は作品ごとに確認する。",
@@ -12173,6 +12226,21 @@
         "新作Brake & Goは確認時にYahooの検索結果に現れなかった。最新投稿が全て検索に出るという前提を置かない。",
         "本番の掲載データ・画像は変更していない。コミット・push・deployは実施していない。"
       ]
+    },
+    {
+      "checkedAt": "2026-12-12T17:39:51.357Z",
+      "scope": "Fast-RのKUNOICHI ANA RUNを個別に確認。前回と重なる2026-12-02〜13（JST）の公開検索表示を参照。",
+      "method": "Yahooリアルタイム検索「#Playload」の新着表示と、Xの元投稿・作者の公開プロフィール先頭を照合。関連検索「from:hoteri_lowp Playload」は該当なし。",
+      "sources": [
+        "https://search.yahoo.co.jp/realtime/search?p=%23Playload",
+        "https://x.com/hoteri_lowp/status/2131715596534559111",
+        "https://x.com/hoteri_lowp"
+      ],
+      "lastObservedPost": "https://x.com/hoteri_lowp/status/2131715596534559111",
+      "limits": [
+        "Xの「最新」はログインが必要。公開検索で表示された範囲と作者プロフィールの先頭を確認。",
+        "12月8日のろーずかんのクリッカーと沖田のサンプル更新も検索結果に表示。今回の依頼にあたる12月12日の1作を個別に評価した。"
+      ]
     }
   ],
   "replacements": [
@@ -12756,6 +12824,36 @@
       "width": 640,
       "height": 576,
       "sha256": "627989c984999a56ad01005d4e10fb16c350f2cdf76168fd6088fd519193fa78"
+    },
+    {
+      "checkedAt": "2026-12-12T17:39:51.357Z",
+      "title": "KUNOICHI ANA RUN",
+      "sourceUrl": "https://x.com/hoteri_lowp/status/2131715596534559111",
+      "url": "/playload/app/#v1.rVfrctu4Ff6fp1C2DUGYEI0LbyZNq4mTOtkklnedpE09ngwFghJjieKItCONRi-xD9MH6pN0AFAipSTddCairSEOgA_nHHznouPj3t_qvJ6K3uv3l8NX5y9f9Z5ePu39_v7y0VTUvXIZU4xW8YmHHlYxRhWXX2UaU_R5VsYYzUdVXIgvvaeLRbIyIZo-xBhNk6omGMcYjYoqxojfL67mlYj7BI3Gs3c5v5ModVILuWSaF3eNbJJf8xhHj_i8qOre1ZtPV0_fXXfw2zeACaa48wEI6BdKKcWBfKSIYB8zKeaY80CvCuSgu5EIP-UMM8LICDNMAAIZz0SWpSlPBZbPFp6TDHu7jQJ7e1rslMCYygmOvY6IYOLJpys6YSeMNUoQpZRSXWJB1DE3EH5KMswwY4z-bxUdLLCPyYGKQUfFH3Udk87QkP53XNeiONgNsPiOuY3LcEAEE3vm7rD2zD0RvsCpUoBRxoiC3RqcjLbmEswJJ8HWOIAAVwoGLazSZ8_g7iVRx9mai1tzg4Ypgbbrm-ZiTAJH7Im0wQABT5vrMd9nnr5d5jHBdvd7aO7PVPEnu-5nmQvR1ZtP58M33w5nBzHkdV3CkPMnAge5-wKKGPL1Oa9ffLyOwdNn589f_P3i5atfX78B0aPsvuB1Pi966SL5cjVNVmJhLtEKlXCdZ2aTox7HcQnX24RVRjIJpnGTiW7KOI6dAQ3L2yibL0w5mcc4yk8JjXLLgiUf3zTH3-S3t3aZ1HF6k99u5EoeNx64-Wo7U7urckE8pdIO48i57Q4ssj-k-0N2i_hNfgs3TQK9iNfgLQhBe2GKFj5A4HInDpqgVrQYSrGPM5yRjGUs87MsAwhcgRAIKcVZkHFNJoDAbyAEWRbgUSZB9DdA4HclxiRL5ZH6GyBwDULQrpPfCuSdPJJ0Vyvx-0ZBmb989TCJ_aERk4wIljEhaQYQ-AcIAUuIIFLHNvn9U4oDP8iwUHY6Wvy49Yn-JCpxfZSrMz8TfhsYAIF_SXNwxgMRMIfssH9pQXzSuuovOzHfukti_1X5ZP8DEHiixEniulnWiTtDgVCKcRBgTAjGjgM20aMta-56edG7UHS70yy7uLm77VC8pVKCRoijFAnF8kSSrJELGOWZOdISK0ArNGpkfLvKChBvZGm7zgoU3pZlzy7efjp_SWLwjrj4rf_hZOheUmABYYyFkXIjNdTb2Eg6gpQbydAZG0OXG8BeiFIktRlApMHoDswfMgXGx_rJzvWzHY-fj59zY9zFiFTnwqfz-7Tbm6yXoWxlQhKgKrSpu0HrZXjiolXIsJSQQEmII0XEkSK2gWiST6cHMETCnHhqedB5J24zgAfJ5tmFCdfbu5v05llPocL1xF7246pMj2zqSidP7OVpn1E4sZcx8XCkr3FiS7dP7JWMTxmMkk7qn0C5RC6Q01agFrRCizpb-ZWUb7Y6cKmD9hBc860S3K7U7UsliAf5nhLcXiIuVfhFkRwB9ee3mDqTUaxS2bq8r80cEUdSHLkwasau5DZicLPpcjX5UphLuJYoi_htUk_sRVKk85kJUR1PH85iYhiLU5u5AxLKIVVDzx1QNWRqGLgDFuJoPqrs8r6ayItaolVYx3FMB4GjXtjAo-GJh-qw3sCuCnWyqC-SmTDhWrW8kWx5I9nyRrLljVTLG6mWN5ItbrRrcSPV4kZtixvtWtzooDmOtKXEx9tXGshX1QiTqJwmKxMj8I46kvnEGbqXhI_F0OOgq-wsryoTrvU2KpXsMzvQ2wkCH_Al4QDqMT0Yd-DdoXNJxkYmg9HgxpCNjESew6eVibsMrnN-Z8J1I9-165YVbbktWaPViWOs755gRBCY5D1gXdeLvBibsreHdpmk19LZpoeAbIJ8TQ2KPATu7ot5zid5LymS3uK-AMhT0IoR2XQ-X5i7048phk-oOk_u99AJAv_549_6JiUvo06VpxideOibMC58QnUerIvSdCDsUCFaiPp-UWw61tHGOkRQY1YHteLHBMPv2vijLvlho10UaKMXojU7z8xyedYngWSyjmtik2hlxQ-r6GFlxTZz5KLVWXziwfWO55vvncm2R3YcWsoK4sBNx29rHSI6eprfdpvWgU1QPGHYww1LNF-b6rHja1MA4KbZYVlRxS2racS-8jYqJnF6Jh0pjSomUP2ETCPdcHWWp8cEY13dzprghettFHMZxZbVxoguPjoExfj8xcU5gJvpgwac5YXpdumkpcnSxCjtj4rqyMXw2MMQqryx2-PYHqLW9OHIdmhDiZZH6ddESM-wYaRPCManwcAL_08aFRPDSM-w3thelGF8npWnFK4fVrHMZ3GMB33XdsK-K_Nb6wQ9SQY7ZzCVj8T4HIT7Dho_e_7iAig2PB7VhTrkYXXaJ7YHH1ZHse26f84_nVwPqolM5lNRjOuJripyZh7PR9VNfhvNm7ol0eaqZgV6xUyVrS3SZ1nr5qMK5pn52V6ezeAs_mwvVaGoymnOhSxMMMr7_SYrzywfWypwiLVXjY48DCM-L-q8uBcbdWytyaxr5NxeykQD3qoGe1etWRvQyagyy2V_bi_hKSGGsToLXKgT-kZMK9HbgZJD0N9UZy3baNkzIwqjdj7A35r_5qFUHuoF3UOV0wSP9cF04ITeQQaq-HEgE2V74ly2Au9VQy67b9lqI8FhpIw4WPZYdwsfVS-tVn3PHTvhqj-3V1K21XMvB48WIrnbHOaj3fzACTV56YCFWxrTcN8elfg3j_4L",
+      "image": "assets/images/arcade/kunoichi-ana-run.png",
+      "scene": "得点90。忍者が最初のジャンプで地面を離れ、目の前に背の高い灰色の障害物が迫る。",
+      "method": "ローカルのPlayload 0.9.7で作者版を起動。通常のキーボード入力で走行し、CRTを有効にしたままアプリのScreenshotで出力。地上の低い障害物、背の高い障害物、低空の鳥が写った複数の場面を比較した。",
+      "selectionReason": "忍者と背の高い障害物が近く、縮小した一覧でもジャンプで何をかわすか読み取りやすい。",
+      "capturedAt": "2026-12-12T17:38:27.596Z",
+      "width": 640,
+      "height": 576,
+      "sha256": "b1f25bdd1e80b35059b0c2c69da90a4a5b466ad54bff670b4077f9a15a8799e4"
+    },
+    {
+      "checkedAt": "2026-12-12T17:47:06.396Z",
+      "title": "KUNOICHI ANA RUN",
+      "sourceUrl": "https://x.com/hoteri_lowp/status/2131715596534559111",
+      "url": "/playload/app/#v1.rVfrctu4Ff6fp1C2DUGYEI0LbyZNq4mTOtkklnedpE09ngwFghJjieKItCONRi-xD9MH6pN0AFAipSTddCairSEOgA_nHHznouPj3t_qvJ6K3uv3l8NX5y9f9Z5ePu39_v7y0VTUvXIZU4xW8YmHHlYxRhWXX2UaU_R5VsYYzUdVXIgvvaeLRbIyIZo-xBhNk6omGMcYjYoqxojfL67mlYj7BI3Gs3c5v5ModVILuWSaF3eNbJJf8xhHj_i8qOre1ZtPV0_fXXfw2zeACaa48wEI6BdKKcWBfKSIYB8zKeaY80CvCuSgu5EIP-UMM8LICDNMAAIZz0SWpSlPBZbPFp6TDHu7jQJ7e1rslMCYygmOvY6IYOLJpys6YSeMNUoQpZRSXWJB1DE3EH5KMswwY4z-bxUdLLCPyYGKQUfFH3Udk87QkP53XNeiONgNsPiOuY3LcEAEE3vm7rD2zD0RvsCpUoBRxoiC3RqcjLbmEswJJ8HWOIAAVwoGLazSZ8_g7iVRx9mai1tzg4Ypgbbrm-ZiTAJH7Im0wQABT5vrMd9nnr5d5jHBdvd7aO7PVPEnu-5nmQvR1ZtP58M33w5nBzHkdV3CkPMnAge5-wKKGPL1Oa9ffLyOwdNn589f_P3i5atfX78B0aPsvuB1Pi966SL5cjVNVmJhLtEKlXCdZ2aTox7HcQnX24RVRjIJpnGTiW7KOI6dAQ3L2yibL0w5mcc4yk8JjXLLgiUf3zTH3-S3t3aZ1HF6k99u5EoeNx64-Wo7U7urckE8pdIO48i57Q4ssj-k-0N2i_hNfgs3TQK9iNfgLQhBe2GKFj5A4HInDpqgVrQYSrGPM5yRjGUs87MsAwhcgRAIKcVZkHFNJoDAbyAEWRbgUSZB9DdA4HclxiRL5ZH6GyBwDULQrpPfCuSdPJJ0Vyvx-0ZBmb989TCJ_aERk4wIljEhaQYQ-AcIAUuIIFLHNvn9U4oDP8iwUHY6Wvy49Yn-JCpxfZSrMz8TfhsYAIF_SXNwxgMRMIfssH9pQXzSuuovOzHfukti_1X5ZP8DEHiixEniulnWiTtDgVCKcRBgTAjGjgM20aMta-56edG7UHS70yy7uLm77VC8pVKCRoijFAnF8kSSrJELGOWZOdISK0ArNGpkfLvKChBvZGm7zgoU3pZlzy7efjp_SWLwjrj4rf_hZOheUmABYYyFkXIjNdTb2Eg6gpQbydAZG0OXG8BeiFIktRlApMHoDswfMgXGx_rJzvWzHY-fj59zY9zFiFTnwqfz-7Tbm6yXoWxlQhKgKrSpu0HrZXjiolXIsJSQQEmII0XEkSK2gWiST6cHMETCnHhqedB5J24zgAfJ5tmFCdfbu5v05llPocL1xF7246pMj2zqSidP7OVpn1E4sZcx8XCkr3FiS7dP7JWMTxmMkk7qn0C5RC6Q01agFrRCizpb-ZWUb7Y6cKmD9hBc860S3K7U7UsliAf5nhLcXiIuVfhFkRwB9ee3mDqTUaxS2bq8r80cEUdSHLkwasau5DZicLPpcjX5UphLuJYoi_htUk_sRVKk85kJUR1PH85iYhiLU5u5AxLKIVVDzx1QNWRqGLgDFuJoPqrs8r6ayItaolVYx3FMB4GjXtjAo-GJh-qw3sCuCnWyqC-SmTDhWrW8kWx5I9nyRrLljVTLG6mWN5ItbrRrcSPV4kZtixvtWtzooDmOtKXEx9tXGshX1QiTqJwmKxMj8I46kvnEGbqXhI_F0OOgq-wsryoTrvU2KpXsMzvQ2wkCH_Al4QDqMT0Yd-DdoXNJxkYmg9HgxpCNjESew6eVibsMrnN-Z8J1I9-165YVbbktWaPViWOs755gRBCY5D1gXdeLvBibsreHdpmk19LZpoeAbIJ8TQ2KPATu7ot5zid5LymS3uK-AMhT0IoR2XQ-X5i7048phk-oOk_u99AJAv_549_6JiUvo06VpxideOibMC58QnUerIvSdCDsUCFaiPp-UWw61tHGOkRQY1YHteLHBMPv2vijLvlho10UaKMXojU7z8xyedYngWSyjmtik2hlxQ-r6GFlxTZz5KLVWXziwfWO55vvncm2R3YcWsoK4sBNx29rHSI6eprfdpvWgU1QPGHYww1LNF-b6rHja1MA4KbZYVlRxS2racS-8jYqJnF6Jh0pjSomUP2ETCPdcHWWp8cEY13dzprghettFHMZxZbVxoguPjoExfj8xcU5gJvpgwac5YXpdumkpcnSxCjtj4rqyMXw2MMQqryx2-PYHqLW9OHIdmhDiZZH6ddESM-wYaRPCManwcAL_08aFRPDSM-w3thelGF8npWnFK4fVrHMZ3GMB33XdsK-K_Nb6wQ9SQY7ZzCVj8T4HIT7Dho_e_7iAig2PB7VhTrkYXXaJ7YHH1ZHse26f84_nVwPqolM5lNRjOuJripyZh7PR9VNfhvNm7ol0eaqZgV6xUyVrS3SZ1nr5qMK5pn52V6ezeAs_mwvVaGoymnOhSxMMMr7_SYrzywfWypwiLVXjY48DCM-L-q8uBcbdWytyaxr5NxeykQD3qoGe1etWRvQyagyy2V_bi_hKSGGsToLXKgT-kZMK9HbgZJD0N9UZy3baNkzIwqjdj7A35r_5qFUHuoF3UOV0wSP9cF04ITeQQaq-HEgE2V74ly2Au9VQy67b9lqI8FhpIw4WPZYdwsfVS-tVn3PHTvhqj-3V1K21XMvB48WIrnbHOaj3fzACTV56YCFWxrTcN8elfg3j_4L",
+      "image": "assets/images/arcade/kunoichi-ana-run.png",
+      "action": "掲載候補を差し替え。灰色の障害物が縮小表示で背景と見分けづらかったため、青い鳥と忍者の両方が判別できる場面を選び直した。",
+      "previousSha256": "b1f25bdd1e80b35059b0c2c69da90a4a5b466ad54bff670b4077f9a15a8799e4",
+      "scene": "得点185。二段ジャンプ中の忍者が左上に、羽を広げた青い鳥が進行方向の斜め下に見える。",
+      "method": "作者版をローカルのPlayload 0.9.7で起動し、Zキーで通常プレイ。低空の鳥が出るまで進み、CRTを有効にしたままアプリのScreenshotで保存。縮小した一覧サイズで複数候補を比較した。",
+      "selectionReason": "明るい青の鳥と緑の忍者が黒い背景の別々の位置に見える。地形に紛れず、障害物と自機の進行方向を縮小表示でも追える。",
+      "capturedAt": "2026-12-12T17:37:39.704Z",
+      "width": 640,
+      "height": 576,
+      "sha256": "404f58cf1e0653dc184f1bbcfaeca2afaba4e98df466b08c0d44dd36ad62e573"
     }
   ],
   "eligibilityHistory": [
