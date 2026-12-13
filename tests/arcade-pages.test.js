@@ -8,8 +8,8 @@ test('one Arcade page keeps its existing URL and needs no navigation', () => {
     const pages = arcadePages(cards);
     assert.equal(pages.length, 1);
     assert.equal(pages[0].path, 'arcade/');
-    assert.equal(pages[0].start, count ? 1 : 0);
-    assert.equal(pages[0].end, count);
+    assert.equal(pages[0].start, count);
+    assert.equal(pages[0].end, count ? 1 : 0);
     assert.deepEqual(pages[0].cards, cards);
     assert.equal(arcadeNavigation(pages, 0), '');
   }
@@ -37,35 +37,45 @@ test('Arcade pagination keeps every game in order across page boundaries', () =>
   assert.doesNotMatch(first, /rel="prev"/);
   assert.match(first, /href="\/playload\/arcade\/page\/2\/" rel="next"/);
   assert.match(middle, /href="\/playload\/arcade\/" rel="prev"/);
-  assert.match(middle, /aria-current="page">31–60</);
+  assert.match(first, /aria-current="page">61–32</);
+  assert.match(middle, /aria-current="page">31–2</);
+  assert.match(last, /aria-current="page">1</);
   assert.match(last, /aria-disabled="true" aria-hidden="true">›/);
   assert.doesNotMatch(last, /rel="next"/);
 });
 
-test('Arcade counts describe the current listing without assigning game IDs', () => {
+test('Arcade ranges number the newest game highest without assigning game IDs', () => {
   for (const [count, ranges] of [
     [1, [[1, 1]]],
-    [30, [[1, 30]]],
+    [30, [[30, 1]]],
     [
       31,
       [
-        [1, 30],
-        [31, 31],
+        [31, 2],
+        [1, 1],
       ],
     ],
     [
       57,
       [
-        [1, 30],
-        [31, 57],
+        [57, 28],
+        [27, 1],
       ],
     ],
     [
       61,
       [
-        [1, 30],
-        [31, 60],
-        [61, 61],
+        [61, 32],
+        [31, 2],
+        [1, 1],
+      ],
+    ],
+    [
+      62,
+      [
+        [62, 33],
+        [32, 3],
+        [2, 1],
       ],
     ],
   ]) {

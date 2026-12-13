@@ -1,16 +1,17 @@
 export const ARCADE_PAGE_SIZE = 30;
 
 export function arcadePages(cards) {
-  const count = Math.max(1, Math.ceil(cards.length / ARCADE_PAGE_SIZE));
+  const total = cards.length;
+  const count = Math.max(1, Math.ceil(total / ARCADE_PAGE_SIZE));
   return Array.from({ length: count }, (_, index) => {
     const offset = index * ARCADE_PAGE_SIZE;
-    const end = Math.min(cards.length, offset + ARCADE_PAGE_SIZE);
+    const endOffset = Math.min(total, offset + ARCADE_PAGE_SIZE);
     return {
       number: index + 1,
-      start: cards.length ? offset + 1 : 0,
-      end,
+      start: total - offset,
+      end: total ? total - endOffset + 1 : 0,
       path: index === 0 ? 'arcade/' : `arcade/page/${index + 1}/`,
-      cards: cards.slice(offset, end),
+      cards: cards.slice(offset, endOffset),
     };
   });
 }

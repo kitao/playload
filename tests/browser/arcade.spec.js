@@ -91,9 +91,9 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
   browser,
 }) => {
   test.skip(pages.length < 2, 'The catalog fits on a single page.');
-  const secondEnd = Math.min(catalog.length, ARCADE_PAGE_SIZE * 2);
-  const secondRange =
-    secondEnd === ARCADE_PAGE_SIZE + 1 ? String(secondEnd) : `${ARCADE_PAGE_SIZE + 1}–${secondEnd}`;
+  const [firstRange, secondRange] = pages.map(({ start, end }) =>
+    start === end ? String(start) : `${start}–${end}`,
+  );
   const context = await browser.newContext({
     javaScriptEnabled: false,
     viewport: { width: 375, height: 900 },
@@ -105,9 +105,7 @@ test('Arcade page links work without JavaScript, preserve order and restore Back
     const firstTitles = await page.locator('.game-title').allTextContents();
     const navigation = page.getByRole('navigation', { name: 'Arcade pages' });
     await expect(navigation).toHaveCount(2);
-    await expect(navigation.first().locator('[aria-current="page"]')).toHaveText(
-      `1–${ARCADE_PAGE_SIZE}`,
-    );
+    await expect(navigation.first().locator('[aria-current="page"]')).toHaveText(firstRange);
     await expect(navigation.first().getByRole('link', { name: 'Previous page' })).toHaveCount(0);
     const next = navigation.last().getByRole('link', { name: 'Next page' });
     await next.scrollIntoViewIfNeeded();

@@ -372,8 +372,8 @@ test('an Arcade catalog crossing a page boundary builds linked static documents'
   const second = await readFile(join(directory, 'playload/arcade/page/2/index.html'), 'utf8');
   assert.equal((first.match(/class="game-link"/g) || []).length, ARCADE_PAGE_SIZE);
   assert.equal((second.match(/class="game-link"/g) || []).length, 1);
-  assert.match(first, /aria-current="page">1–30</);
-  assert.match(second, /aria-current="page">31</);
+  assert.match(first, /aria-current="page">31–2</);
+  assert.match(second, /aria-current="page">1</);
   assert.match(second, /class="arcade-count">31 titles</);
   assert.match(first, /href="\/playload\/arcade\/page\/2\/" rel="next"/);
   assert.match(second, /href="\/playload\/arcade\/" rel="prev"/);
